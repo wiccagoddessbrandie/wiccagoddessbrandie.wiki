@@ -131,4 +131,3 @@ Contact
 Manage cookies
 Do not share my personal information
 wiccagoddessbrandie (Brandie Raquel Jackson)
-https://github.com/wiccagoddessbrandie/wiccagoddessbrandie
